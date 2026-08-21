@@ -1,4 +1,4 @@
-# AI Gateway feature notebooks
+# Databricks AI Gateway feature notebooks
 
 Hardened, **parameterised**, **idempotent** Databricks notebooks that stand up and showcase the full
 Unity AI Gateway feature set. No hardcoded workspace values — everything is a widget. Exported in
