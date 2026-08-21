@@ -26,4 +26,12 @@ Databricks **source (`.py`) format**; import the folder via **Workspace → Impo
 - **Robust:** every external call is wrapped with a clear, actionable error message.
 - **Portable:** point the widgets at any workspace/catalog/models — nothing here is workspace-specific.
 
-> Prefer infrastructure-as-code? The `../terraform/` project provisions the same setup declaratively.
+> Prefer infrastructure-as-code? The companion **AI-Gateway-Terraform** repo provisions the same setup declaratively.
+
+---
+
+## Notice
+Provided by **Databricks Field Engineering** for demonstration and enablement — **not an official
+Databricks product**, offered **as-is without warranty**. All example data is **synthetic** (no real
+customer or personal data); no secrets are included (provider keys are secret references). Databricks
+features evolve — validate against your workspace's current APIs before production use. See `NOTICE.md`.
